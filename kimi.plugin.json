@@ -36,7 +36,6 @@
     "longDescription": "Your AI paid media team. Search for what you need in plain language — Google Ads, Microsoft Ads (Bing), Meta Ads (Facebook & Instagram), TikTok Ads, LinkedIn Ads, Amazon Ads, Walmart Connect, or ChatGPT Ads — and Adspirer executes it: keyword research with real CPC data, campaign and ad group creation (always launched paused for your approval), performance and ROAS analysis, wasted spend detection, audience insights, ad copy writing, budget optimization, and scheduled cross-platform reports. Also surfaces Google Analytics 4, Search Console, Tag Manager, and Klaviyo data alongside your campaigns. Built for marketers, agencies, and founders running PPC and paid social.",
     "developerName": "Adspirer",
     "websiteURL": "https://www.adspirer.com",
-    "iconUrl": "https://raw.githubusercontent.com/amekala/ads-mcp/main/plugins/adspirer/assets/adspirer.png",
     "category": "PRODUCTIVITY"
   },
   "skills": "./skills/",

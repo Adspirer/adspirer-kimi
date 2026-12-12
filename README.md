@@ -9,7 +9,7 @@ Agent Skills. Campaigns are created paused, and changes need your approval.
 | --- | --- |
 | `kimi.plugin.json` | Plugin manifest |
 | `skills/` | 24 Agent Skills |
-| `icon.png`, `assets/` | Icons |
+| `icon.png` | Plugin icon |
 
 ## Install
 
