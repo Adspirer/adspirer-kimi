@@ -1,0 +1,49 @@
+{
+  "$schema": "https://catalog.msh.team/misc/kimi.plugin.schema.json",
+  "name": "adspirer-ads",
+  "version": "1.0.0",
+  "description": "AI advertising agents for paid media: create, analyze, and optimize ad campaigns across Google Ads, Microsoft Ads (Bing), Meta Ads (Facebook & Instagram), TikTok Ads, LinkedIn Ads, Amazon Ads, Walmart Connect, and ChatGPT Ads. PPC keyword research with live CPC data, campaign creation, performance analysis, wasted-spend and creative-fatigue detection, budget optimization, and cross-platform reporting. Includes Google Analytics 4, Search Console, Tag Manager, and Klaviyo insights.",
+  "keywords": [
+    "ads",
+    "advertising",
+    "paid-media",
+    "ppc",
+    "google-ads",
+    "meta-ads",
+    "facebook-ads",
+    "instagram-ads",
+    "tiktok-ads",
+    "linkedin-ads",
+    "amazon-ads",
+    "microsoft-ads",
+    "bing-ads",
+    "chatgpt-ads",
+    "google-analytics",
+    "analytics",
+    "performance-marketing",
+    "campaign-management",
+    "keyword-research",
+    "ad-copy",
+    "budget-optimization",
+    "mcp"
+  ],
+  "author": "Adspirer",
+  "license": "MIT",
+  "skillInstructions": "首次使用会触发 Adspirer OAuth 登录（浏览器中完成，Google 或邮箱免费注册，无需信用卡）。任何广告操作前先调用 get_connections_status 确认已连接的平台与账号；未连接的平台引导用户到 https://adspirer.ai/connections 绑定。新建活动一律以暂停状态创建，须经用户明确确认后才启用。写操作（建活动、改预算）执行前先向用户说明并获确认。 绝不代用户购买、升级、续订或试用任何订阅或付费功能；遇到额度或套餐限制时停止并告知用户。",
+  "interface": {
+    "displayName": "Adspirer Advertising Agents",
+    "shortDescription": "AI 广告投放代理 — Google / Microsoft / Meta / TikTok / LinkedIn / Amazon 等付费媒体（paid media & PPC）的创建、分析与优化",
+    "longDescription": "Your AI paid media team. Search for what you need in plain language — Google Ads, Microsoft Ads (Bing), Meta Ads (Facebook & Instagram), TikTok Ads, LinkedIn Ads, Amazon Ads, Walmart Connect, or ChatGPT Ads — and Adspirer executes it: keyword research with real CPC data, campaign and ad group creation (always launched paused for your approval), performance and ROAS analysis, wasted spend detection, audience insights, ad copy writing, budget optimization, and scheduled cross-platform reports. Also surfaces Google Analytics 4, Search Console, Tag Manager, and Klaviyo data alongside your campaigns. Built for marketers, agencies, and founders running PPC and paid social.",
+    "developerName": "Adspirer",
+    "websiteURL": "https://www.adspirer.com",
+    "iconUrl": "https://raw.githubusercontent.com/amekala/ads-mcp/main/plugins/adspirer/assets/adspirer.png",
+    "category": "PRODUCTIVITY"
+  },
+  "skills": "./skills/",
+  "mcpServers": {
+    "adspirer-ads": {
+      "url": "https://mcp.adspirer.com/mcp"
+    }
+  },
+  "homepage": "https://www.adspirer.com"
+}
